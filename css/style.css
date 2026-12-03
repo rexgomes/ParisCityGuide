@@ -103,7 +103,7 @@ main {
 
 
 .about {
-    background-color: rgb(207, 207, 151);
+    background-color: #d4d4b7;
     
 }
 
@@ -117,15 +117,11 @@ main {
     height: 460px;
     width: 400px;
     margin-bottom: 20px;
-    background-color: #dbb882;
+    background-color: #d5d5db;
     transition: 0.3s;
     
     
 }
-
-
-
-
 
 .tile p {
     padding: 5px 10px;
@@ -191,3 +187,29 @@ footer {
     width: 50px;
 }
 
+.about-us {
+    background-color: #e7dede;
+    padding: 1em;
+     
+    
+}
+
+.about-us h2 {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.about-us p {
+    line-height: 1.5;
+}
+
+.fav {
+    border:0;
+    font-size: 15px;
+    padding: 0 15px;
+    
+}
+
+.fav:hover {
+    background-color: #bbf5ca;
+}
