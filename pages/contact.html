@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the Paris City Guide visitor support team for travel advice, itinerary help, or accessibility enquiries.">
+    <title>Contact Us | Paris City Guide</title>
+    <link rel="icon" type="image/png" href="../media/images/france.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/nav.js"></script>
+    <script src="../js/fav.js"></script>
+    <script src="../js/search.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navBar" aria-label="Main Navigation">
+            <a href="../index.html">
+                <div class="head">
+                    <img class="logo" src="../media/images/logo.png" alt="Paris City Guide logo">
+                    <h1>PARIS</h1>
+                </div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
+            <div class="topBar" id="topBar">
+                <ul>
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="../pages/attractions.html">ATTRACTIONS</a></li>
+                    <li><a href="../pages/favourites.html">FAVOURITES (<span id="navFavCount">0</span>)</a></li>
+                    <li><a href="../pages/about.html">ABOUT</a></li>
+                    <li><a href="../pages/contact.html" class="active">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>CONTACT US</h2>
+        <p class="page-intro">Have a question about visiting Paris or planning your itinerary? Fill out the enquiry form below.</p>
+
+        <section class="contact-card" aria-label="Visitor enquiry form">
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Enquiry Topic</label>
+                    <select id="subject" name="subject">
+                        <option value="General">General Visitor Information</option>
+                        <option value="Attractions">Attraction Tickets &amp; Hours</option>
+                        <option value="Accessibility">Accessibility Support</option>
+                        <option value="Transport">Metro &amp; Transport Advice</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message <span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here (minimum 10 characters)..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Enquiry</button>
+
+                <!-- Dynamic DOM Validation & Confirmation Message -->
+                <p id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <ul>
+                <li class="links">&#174; ParisCityGuide</li>
+                <li class="links"><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="social">
+                <ul>
+                    <li><a href="#"><img src="../media/images/facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="../media/images/instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="../media/images/twitter.png" alt="X"></a></li>
+                    <li><a href="#"><img src="../media/images/pinterest.png" alt="Pinterest"></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
