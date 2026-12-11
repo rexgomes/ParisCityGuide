@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visitor details, opening hours, Metro directions, and history for Notre Dame Cathedral in Paris.">
+    <title>Notre Dame | Paris City Guide</title>
+    <link rel="icon" type="image/png" href="../media/images/france.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/favourites.js" defer></script>
+    <script src="../js/details.js" defer></script>
+    <script src="../js/visitor.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navBar" aria-label="Main Navigation">
+            <a href="../index.html">
+                <div class="head">
+                    <img class="logo" src="../media/images/logo.png" alt="Paris City Guide logo">
+                    <h1>PARIS</h1>
+                </div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
+            <div class="topBar" id="topBar">
+                <ul>
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="attractions.html" class="active">ATTRACTIONS</a></li>
+                    <li><a href="favourites.html">FAVOURITES (<span id="navFavCount">0</span>)</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="details-container">
+        <a href="attractions.html" class="back-link">&larr; Back to All Attractions</a>
+
+        <article class="detail-card">
+            <img src="../media/images/notre-dame.jpg" alt="Notre-Dame Cathedral in Paris" class="detail-banner">
+
+            <div class="detail-body">
+                <span class="category">Cathedral, Minor basilica</span>
+                <h2>Notre Dame</h2>
+                <p class="location">Parvis Notre-Dame – Place Jean-Paul-II, 75004 Paris, France</p>
+
+                <p class="detail-desc">
+                    Cathédrale Notre-Dame de Paris, dedicated to the Virgin Mary, is one of the finest examples of French Gothic architecture in Europe. Situated on the Île de la Cité in the heart of the River Seine, it is renowned for its flying buttresses, intricate rose windows, and iconic twin towers.
+                </p>
+
+                <!-- Show/Hide Visitor Information -->
+                <div class="visitor-section">
+                    <button type="button" class="toggle-details-btn" aria-expanded="false">Show Visitor Info</button>
+                    <div class="visitor-details" style="display: none;">
+                        <h3>Practical Visitor Information</h3>
+                        <ul>
+                            <li><strong>Opening Hours:</strong> Monday – Friday 07:50 – 19:00 | Weekends 08:15 – 19:30</li>
+                            <li><strong>Nearest Metro:</strong> Cité (Line 4) or Saint-Michel Notre-Dame (RER B &amp; C)</li>
+                            <li><strong>Admission:</strong> Free entry to the Cathedral (advance free time-slot booking recommended)</li>
+                            <li><strong>Accessibility:</strong> Step-free main entrance via the south side; tactile guides available</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detail-actions">
+                    <a href="attractions.html" class="btn-secondary">Explore More Places</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <ul>
+                <li class="links">&#174; ParisCityGuide</li>
+                <li class="links"><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="social">
+                <ul>
+                    <li><a href="#"><img src="../media/images/facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="../media/images/instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="../media/images/twitter.png" alt="X"></a></li>
+                    <li><a href="#"><img src="../media/images/pinterest.png" alt="Pinterest"></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

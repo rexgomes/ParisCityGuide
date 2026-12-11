@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visitor details, opening hours, Metro directions, and history for Notre Dame Cathedral in Paris.">
+    <title>Notre Dame | Paris City Guide</title>
+    <link rel="icon" type="image/png" href="../media/images/france.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/favourites.js" defer></script>
+    <script src="../js/details.js" defer></script>
+    <script src="../js/visitor.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navBar" aria-label="Main Navigation">
+            <a href="../index.html">
+                <div class="head">
+                    <img class="logo" src="../media/images/logo.png" alt="Paris City Guide logo">
+                    <h1>PARIS</h1>
+                </div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
+            <div class="topBar" id="topBar">
+                <ul>
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="attractions.html" class="active">ATTRACTIONS</a></li>
+                    <li><a href="favourites.html">FAVOURITES (<span id="navFavCount">0</span>)</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="details-container">
+        <a href="attractions.html" class="back-link">&larr; Back to All Attractions</a>
+
+<article class="detail-card">
+    <img src="../media/images/sacre-coeur.jpg" alt="Sacré-Cœur Basilica in Montmartre, Paris" class="detail-banner">
+
+    <div class="detail-body">
+        <span class="category">Cathedral, Minor basilica</span>
+        <h2>Sacre-Coeur</h2>
+        <p class="location">35 Rue du Chevalier de la Barre, 75018 Paris, France</p>
+
+        <p class="detail-desc">
+            The Basilica of the Sacred Heart of Jesus (Sacré-Cœur) sits at the summit of the Montmartre hill, the highest point in Paris. Built from travertine stone that stays white in the rain, its Romano-Byzantine domes offer sweeping panoramic views across the entire city.
+        </p>
+
+        <div class="visitor-section">
+            <button type="button" class="toggle-details-btn" aria-expanded="false">Show Visitor Info</button>
+            <div class="visitor-details" style="display: none;">
+                <h3>Practical Visitor Information</h3>
+                <ul>
+                    <li><strong>Opening Hours:</strong> Daily 06:30 – 22:30 (Dome open 10:00 – 19:00)</li>
+                    <li><strong>Nearest Metro:</strong> Anvers (Line 2) or Abbesses (Line 12) + Montmartre Funicular</li>
+                    <li><strong>Admission:</strong> Free entry to the Basilica (€8 for Dome access)</li>
+                    <li><strong>Accessibility:</strong> Lift access via Rue du Chevalier de la Barre; funicular accepts standard Metro tickets</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="detail-actions">
+            <a href="attractions.html" class="btn-secondary">Explore More Places</a>
+        </div>
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <ul>
+                <li class="links">&#174; ParisCityGuide</li>
+                <li class="links"><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="social">
+                <ul>
+                    <li><a href="#"><img src="../media/images/facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="../media/images/instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="../media/images/twitter.png" alt="X"></a></li>
+                    <li><a href="#"><img src="../media/images/pinterest.png" alt="Pinterest"></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visitor details, opening hours, Metro directions, and history for Notre Dame Cathedral in Paris.">
+    <title>Notre Dame | Paris City Guide</title>
+    <link rel="icon" type="image/png" href="../media/images/france.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/favourites.js" defer></script>
+    <script src="../js/details.js" defer></script>
+    <script src="../js/visitor.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navBar" aria-label="Main Navigation">
+            <a href="../index.html">
+                <div class="head">
+                    <img class="logo" src="../media/images/logo.png" alt="Paris City Guide logo">
+                    <h1>PARIS</h1>
+                </div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
+            <div class="topBar" id="topBar">
+                <ul>
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="attractions.html" class="active">ATTRACTIONS</a></li>
+                    <li><a href="favourites.html">FAVOURITES (<span id="navFavCount">0</span>)</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="details-container">
+        <a href="attractions.html" class="back-link">&larr; Back to All Attractions</a>
+
+        <article class="detail-card">
+    <img src="../media/images/palais-garnier.jpg" alt="Grand facade of the Palais Garnier Opera House in Paris" class="detail-banner">
+
+    <div class="detail-body">
+        <span class="category">Opera House</span>
+        <h2>Palais Garnier</h2>
+        <p class="location">Place de l'Opéra, 75009 Paris, France</p>
+
+        <p class="detail-desc">
+            Designed by Charles Garnier in the opulent Beaux-Arts style, this historic 1,979-seat opera house is famous for its Grand Staircase, gilded foyers, and Marc Chagall-painted auditorium ceiling. It also served as the setting for Gaston Leroux's novel <em>The Phantom of the Opera</em>.
+        </p>
+
+        <div class="visitor-section">
+            <button type="button" class="toggle-details-btn" aria-expanded="false">Show Visitor Info</button>
+            <div class="visitor-details" style="display: none;">
+                <h3>Practical Visitor Information</h3>
+                <ul>
+                    <li><strong>Opening Hours:</strong> Daily 10:00 – 17:00 (May close early on matinee performance days)</li>
+                    <li><strong>Nearest Metro:</strong> Opéra (Lines 3, 7, 8) or Auber (RER A)</li>
+                    <li><strong>Admission:</strong> €15 Self-guided visit (€10 reduced rate)</li>
+                    <li><strong>Accessibility:</strong> Step-free access via the Rue Auber entrance and internal lifts</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="detail-actions">
+            <a href="attractions.html" class="btn-secondary">Explore More Places</a>
+        </div>
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <ul>
+                <li class="links">&#174; ParisCityGuide</li>
+                <li class="links"><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="social">
+                <ul>
+                    <li><a href="#"><img src="../media/images/facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="../media/images/instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="../media/images/twitter.png" alt="X"></a></li>
+                    <li><a href="#"><img src="../media/images/pinterest.png" alt="Pinterest"></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -327,6 +327,20 @@ input:focus-visible {
     .panel {
         grid-template-columns: repeat(2, 1fr);
     }
+    .form-container {
+        width: auto;
+    }
+
+}
+@media (max-width: 640px) {
+
+    .form-container {
+        width: 92%;
+    }
+    .banner {
+        display:none;
+    }
+
 }
 
 /* ===== Desktop Breakpoint ===== */
@@ -349,4 +363,217 @@ input:focus-visible {
     .panel {
         grid-template-columns: repeat(3, 1fr);
     }
+}
+
+/* ===== Contact Form ===== */
+.page-intro {
+    margin-bottom: 1.5rem;
+    color: #4b5563;
+}
+
+.form-container {
+    
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.form-container > h2 {
+    border-bottom: 3px solid #c8102e;
+    display: inline-block;
+    
+}
+
+.contact-card {
+    background: #ffffff;
+    max-width: 650px;
+    padding: 1.75rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    color: #1b2a4a;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #1f2937;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1b2a4a;
+}
+
+.submit-btn {
+    background-color: #c8102e;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #9e0b23;
+}
+
+#formStatus {
+    margin-top: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+#formStatus.error {
+    padding: 0.75rem 1rem;
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #f87171;
+}
+
+#formStatus.success {
+    padding: 0.75rem 1rem;
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #4ade80;
+}
+
+/* ===== Attraction Detail Page ===== */
+.back-link {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+    color: #1b2a4a;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.details-container {
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+.back-link:hover {
+    color: #c8102e;
+    text-decoration: underline;
+}
+
+.detail-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    max-width: 850px;
+}
+
+.detail-banner {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.detail-body {
+    padding: 1.75rem;
+}
+
+.detail-body .category {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    background-color: #e2e8f0;
+    color: #1b2a4a;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.detail-body h2 {
+    font-size: 2rem;
+    color: #1b2a4a;
+    margin-bottom: 0.25rem;
+}
+
+.detail-body .location {
+    color: #4b5563;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.detail-desc {
+    font-size: 1.05rem;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+.visitor-section {
+    margin-bottom: 1.5rem;
+}
+
+.toggle-details-btn {
+    background-color: #1b2a4a;
+    color: #ffffff;
+    border: none;
+    padding: 0.65rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.toggle-details-btn:hover {
+    background-color: #c8102e;
+}
+
+.visitor-details {
+    margin-top: 1rem;
+    padding: 1.25rem;
+    background-color: #f1f5f9;
+    border-left: 4px solid #c8102e;
+    border-radius: 6px;
+}
+
+.visitor-details h3 {
+    color: #1b2a4a;
+    margin-bottom: 0.65rem;
+}
+
+.visitor-details ul {
+    list-style: none;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 0.65rem 1.2rem;
+    border: 2px solid #1b2a4a;
+    color: #1b2a4a;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #1b2a4a;
+    color: #ffffff;
 }
