@@ -124,6 +124,11 @@ header {
     padding-bottom: 0.25rem;
 }
 
+.more {
+    text-align: center;
+    margin-top: 50px;
+}
+
 /* ===== Search & Filters ===== */
 .controls {
     background: #ffffff;
